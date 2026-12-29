@@ -83,6 +83,10 @@ jobs:
           godot="$RUNNER_TEMP/godot/${{ matrix.godot }}"
           zip="F3A-Flight-Sim-${TAG//\//-}-${{ matrix.preset }}.zip"
           mkdir -p dist
+          if [ "$GITHUB_EVENT_NAME" = release ]; then
+            sed "s/^config\/name=.*/&\\"$'\n'"config\/version=\"${TAG#v}\"/" godot/project.godot > project.tmp
+            mv project.tmp godot/project.godot
+          fi
           "$godot" --headless --path godot --import
           "$godot" --headless --path godot --export-release "${{ matrix.preset }}" "../dist/F3A Sim.zip"
           mv "dist/F3A Sim.zip" "dist/$zip"
