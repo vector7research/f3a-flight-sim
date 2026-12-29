@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4bg863fqj76f"
 path.bptc="res://.godot/imported/land.webp-6af1243a26461c1ec6735df3a2762dbd.bptc.ctex"
+path.astc="res://.godot/imported/land.webp-6af1243a26461c1ec6735df3a2762dbd.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenery/land.webp"
-dest_files=["res://.godot/imported/land.webp-6af1243a26461c1ec6735df3a2762dbd.bptc.ctex"]
+dest_files=["res://.godot/imported/land.webp-6af1243a26461c1ec6735df3a2762dbd.bptc.ctex", "res://.godot/imported/land.webp-6af1243a26461c1ec6735df3a2762dbd.astc.ctex"]
 
 [params]
 

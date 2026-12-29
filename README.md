@@ -15,6 +15,14 @@ Fly it with your own RC transmitter from the pilot's spot, inside the aerobatic 
 * **Radio** with flight conditions, stick conditions, rates, expo, curves and mixes.
 * **Wind** with gusts, turbulence and a tree-line wake.
 
+## Download
+
+Each [release](../../releases) has a Mac and a Windows app: unzip it and double-click. They are not signed, so
+the first start needs your OK:
+
+* **Mac:** open it once, then choose **Open Anyway** in System Settings > Privacy & Security.
+* **Windows:** choose **More info**, then **Run anyway**. The Windows app has not been tried by a person yet.
+
 ## Build and run
 
 You need CMake 3.20, a C++20 compiler, Python 3 and [Godot 4.4 or later](https://godotengine.org/download).
@@ -56,6 +64,9 @@ HOME=$(mktemp -d) godot --headless --path godot -s tests/test_radio.gd
 
 An airplane is a text file in `godot/airplanes/` with a `.glb` model beside it.
 [airplane_file.cpp](core/src/airplane_file.cpp) explains the format.
+
+Publishing a release on GitHub builds both apps and attaches them ([release.yml](.github/workflows/release.yml)).
+To try the build without a release, run **Release apps** from the Actions tab.
 
 See the [roadmap](ROADMAP.md) for what comes next.
 

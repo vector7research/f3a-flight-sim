@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://iv3sqc625cui"
 path.bptc="res://.godot/imported/hills.webp-0c02ce5183a07f639a54edd2826c2107.bptc.ctex"
+path.astc="res://.godot/imported/hills.webp-0c02ce5183a07f639a54edd2826c2107.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenery/hills.webp"
-dest_files=["res://.godot/imported/hills.webp-0c02ce5183a07f639a54edd2826c2107.bptc.ctex"]
+dest_files=["res://.godot/imported/hills.webp-0c02ce5183a07f639a54edd2826c2107.bptc.ctex", "res://.godot/imported/hills.webp-0c02ce5183a07f639a54edd2826c2107.astc.ctex"]
 
 [params]
 

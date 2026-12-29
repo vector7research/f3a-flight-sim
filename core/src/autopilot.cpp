@@ -17,11 +17,17 @@ Vec3 project_perp(const Vec3& v, const Vec3& axis) { return v - axis * dot(v, ax
 }
 
 bool Autopilot::load(const std::string& path, std::string* error) {
-    std::ifstream in(path);
-    if (!in) {
-        if (error) *error = "cannot open " + path;
-        return false;
-    }
+    std::ifstream file(path);
+    std::stringstream text;
+    if (file) text << file.rdbuf();
+    std::string why = "cannot open";
+    if (file && parse(text.str(), &why)) return true;
+    if (error) *error = path + ": " + why;
+    return false;
+}
+
+bool Autopilot::parse(const std::string& text, std::string* error) {
+    std::istringstream in(text);
     ref_.clear();
     figs_.clear();
     std::string line;
@@ -54,7 +60,7 @@ bool Autopilot::load(const std::string& path, std::string* error) {
         ref_.push_back(s);
     }
     if (ref_.size() < 2) {
-        if (error) *error = "no samples in " + path;
+        if (error) *error = "no samples";
         ref_.clear();
         return false;
     }

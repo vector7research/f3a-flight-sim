@@ -29,6 +29,7 @@ public:
     enum Kind { Track = 0, Snap = 1, SpinKind = 2, StallTurnKind = 3, Ground = 4 };
 
     bool load(const std::string& csv_path, std::string* error = nullptr);
+    bool parse(const std::string& text, std::string* error = nullptr);
     bool loaded() const { return !ref_.empty(); }
 
     void learn(const Aircraft& ac) { handling_ = measure_handling(ac); }

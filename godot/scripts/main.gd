@@ -129,7 +129,7 @@ func _ready() -> void:
 		rl.add_child(distance_gauge)
 		distance_gauge.visible = bool(view_cfg.distance_gauge) or "--gauge" in OS.get_cmdline_user_args()
 		distance_gauge.line = float(box_cfg.distance)
-	if not sim.autopilot_load(ProjectSettings.globalize_path("res://sequences/p27.ref")):
+	if not sim.autopilot_load("res://sequences/p27.ref"):
 		push_warning("P-27 reference not found (sequences/p27.ref)")
 	overlay.setup(sim)
 	overlay.visible = bool(view_cfg.overlay) or "--overlay" in OS.get_cmdline_user_args()
@@ -209,6 +209,7 @@ func set_airplane(key: String) -> void:
 
 
 func _fatal(msg: String) -> void:
+	push_error(msg)
 	var l := Label.new()
 	l.text = msg
 	l.position = Vector2(40, 40)

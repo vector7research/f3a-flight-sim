@@ -12,3 +12,4 @@ godot/bin/*.exp
 __pycache__/
 .DS_Store
 godot/openxr_action_map.tres
+dist/

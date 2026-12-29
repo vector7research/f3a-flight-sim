@@ -252,7 +252,7 @@ void F3ASim::set_wind(double speed, double from_deg, double turbulence) {
 }
 
 bool F3ASim::autopilot_load(const String& csv_path) {
-    return ap_.load(csv_path.utf8().get_data());
+    return ap_.parse(FileAccess::get_file_as_string(csv_path).utf8().get_data());
 }
 
 void F3ASim::autopilot_start(double ref_time) {

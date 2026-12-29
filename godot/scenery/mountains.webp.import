@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://4bdr274faqvn"
 path.bptc="res://.godot/imported/mountains.webp-d8d2e473599539537d171f076fadfdc9.bptc.ctex"
+path.astc="res://.godot/imported/mountains.webp-d8d2e473599539537d171f076fadfdc9.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenery/mountains.webp"
-dest_files=["res://.godot/imported/mountains.webp-d8d2e473599539537d171f076fadfdc9.bptc.ctex"]
+dest_files=["res://.godot/imported/mountains.webp-d8d2e473599539537d171f076fadfdc9.bptc.ctex", "res://.godot/imported/mountains.webp-d8d2e473599539537d171f076fadfdc9.astc.ctex"]
 
 [params]
 

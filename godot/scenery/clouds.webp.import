@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdokuv7narsyj"
 path.bptc="res://.godot/imported/clouds.webp-66431f2955a67fd50baf26c159f2fe31.bptc.ctex"
+path.astc="res://.godot/imported/clouds.webp-66431f2955a67fd50baf26c159f2fe31.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenery/clouds.webp"
-dest_files=["res://.godot/imported/clouds.webp-66431f2955a67fd50baf26c159f2fe31.bptc.ctex"]
+dest_files=["res://.godot/imported/clouds.webp-66431f2955a67fd50baf26c159f2fe31.bptc.ctex", "res://.godot/imported/clouds.webp-66431f2955a67fd50baf26c159f2fe31.astc.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2m2t1ppaem6"
 path.bptc="res://.godot/imported/grass_meadow.webp-bd9108eb2f6bc71429d108aa4204c02c.bptc.ctex"
+path.astc="res://.godot/imported/grass_meadow.webp-bd9108eb2f6bc71429d108aa4204c02c.astc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenery/grass_meadow.webp"
-dest_files=["res://.godot/imported/grass_meadow.webp-bd9108eb2f6bc71429d108aa4204c02c.bptc.ctex"]
+dest_files=["res://.godot/imported/grass_meadow.webp-bd9108eb2f6bc71429d108aa4204c02c.bptc.ctex", "res://.godot/imported/grass_meadow.webp-bd9108eb2f6bc71429d108aa4204c02c.astc.ctex"]
 
 [params]
 
