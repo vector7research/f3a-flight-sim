@@ -2,6 +2,9 @@
 # godot-cpp is fetched automatically, or point GODOT_CPP_PATH at a local checkout.
 include(FetchContent)
 
+# Only the Godot classes the extension uses: add to the list when it needs another.
+set(GODOTCPP_BUILD_PROFILE "${CMAKE_CURRENT_SOURCE_DIR}/build_profile.json" CACHE PATH "")
+
 set(GODOT_CPP_PATH "" CACHE PATH "Path to a local godot-cpp checkout (branch godot-4.4-stable)")
 if(GODOT_CPP_PATH)
   add_subdirectory(${GODOT_CPP_PATH} ${CMAKE_BINARY_DIR}/godot-cpp EXCLUDE_FROM_ALL)
