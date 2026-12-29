@@ -29,6 +29,7 @@ jobs:
             editor: Godot_v4.7.2-stable_macos.universal.zip
             editor_sha512: 38aa16e5bba2083941fc5b3e54be0089bd4cc35e32415f5b9fd9a8a6a7b9818255d44532ea8ef94b5aef56c4b407c2d634fa4f657e4ebe681ebbf59b7bac69ca
             sha512: shasum -a 512
+            tar: tar
             godot: Godot.app/Contents/MacOS/Godot
             templates: macos.zip
             template_dir: Library/Application Support/Godot/export_templates/4.7.2.stable
@@ -39,6 +40,7 @@ jobs:
             editor: Godot_v4.7.2-stable_win64.exe.zip
             editor_sha512: 83decd58fdf67b9d657958a1ae6bf1929c20785315a81effe245874cdc57acb709bf868e00778a96984338c1b29dafdb453c6847747694621c6ecf5da2259993
             sha512: sha512sum
+            tar: /c/Windows/System32/tar.exe
             godot: Godot_v4.7.2-stable_win64_console.exe
             templates: windows_release_x86_64.exe
             template_dir: AppData/Roaming/Godot/export_templates/4.7.2.stable
@@ -70,8 +72,8 @@ jobs:
           curl -fsSL --retry 3 -o templates.zip "$GODOT_URL/Godot_v4.7.2-stable_export_templates.tpz"
           ${{ matrix.sha512 }} -c <<< "${{ matrix.editor_sha512 }}  editor.zip"
           ${{ matrix.sha512 }} -c <<< "$TEMPLATES_SHA512  templates.zip"
-          unzip -q editor.zip
-          unzip -q -j templates.zip "templates/${{ matrix.templates }}" templates/version.txt -d "$HOME/${{ matrix.template_dir }}"
+          ${{ matrix.tar }} -xf editor.zip
+          ${{ matrix.tar }} -xf templates.zip --strip-components 1 -C "$HOME/${{ matrix.template_dir }}" "templates/${{ matrix.templates }}" templates/version.txt
           rm templates.zip
 
       - name: Export the app
@@ -88,7 +90,8 @@ jobs:
 
       - name: Check that the app starts
         run: |
-          unzip -q "$ZIP" -d "$RUNNER_TEMP/app"
+          mkdir -p "$RUNNER_TEMP/app"
+          ${{ matrix.tar }} -xf "$ZIP" -C "$RUNNER_TEMP/app"
           "$RUNNER_TEMP/app/${{ matrix.app }}" --headless --xr-mode off --quit-after 600 --log-file "$RUNNER_TEMP/app.log"
           cat "$RUNNER_TEMP/app.log"
           grep -q "Godot Engine" "$RUNNER_TEMP/app.log"
