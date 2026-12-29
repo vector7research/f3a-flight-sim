@@ -1,0 +1,14 @@
+build/
+build-*/
+godot/.godot/
+godot/bin/*.so
+godot/bin/*.dll
+godot/bin/*.dylib
+godot/bin/*.framework/
+godot/bin/*.lib
+godot/bin/*.exp
+*.csv
+
+__pycache__/
+.DS_Store
+godot/openxr_action_map.tres

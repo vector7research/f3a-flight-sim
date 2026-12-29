@@ -1,0 +1,105 @@
+# Millimetres, degrees, grams, kg m^2; x aft of the motor mount's front face, y right, z up from the thrust line.
+# core/src/airplane_file.cpp explains each word.
+airplane bj-craft-epilogue
+name Epilogue
+maker BJ Craft
+note Weight: published. CG: published: 225 mm behind the leading edge of the wing root. Wing angles: one builder's airplane. Thrust line: down thrust: the same builder; right thrust: what the model needs for straight up lines.
+weight 4800
+cg 519 0
+inertia 0.2300 0.7500 0.9800 0.0226
+chord 433.9 349.7
+drive single 540 -33.9 2 1
+
+surface wing_right wing 0 0.7 14 5.89 10.5005
+  cut 293.8 0.0 -45.0 472.8 0.316
+  cut 316.0 62.0 -44.4 453.3 0.318
+  cut 352.9 165.0 -43.4 420.9 0.321
+  cut 386.5 268.0 -42.4 391.9 0.323
+  cut 389.7 278.0 -42.3 389.1 0.323
+  cut 451.0 469.0 -40.5 336.2 0.326
+  cut 501.3 585.0 -39.4 291.0 0.343
+  cut 556.9 700.0 -38.3 240.4 0.375
+  cut 598.5 800.0 -37.3 203.2 0.403
+  cut 654.7 900.0 -36.4 151.5 0.485
+  cut 674.8 918.0 -36.2 132.1 0.544
+  cut 710.8 928.0 -36.1 96.6 0.736
+  cut 725.2 932.0 -36.1 82.4 0.859
+  cut 804.9 940.0 -36.0 3.0 1.000
+  control aileron 30 278 928
+  twin wing_left
+
+surface canalizer_right canalizer 1 0.5 6 4.20 4.91071
+  cut 598.0 0.0 232.0 224.0 0.000
+  cut 707.4 309.0 232.0 70.0 0.000
+  twin canalizer_left
+
+surface stab_right stab 0 0 6 4.18 8.98055
+  cut 1570.8 0.0 -22.0 269.3 0.280
+  cut 1578.8 22.0 -22.0 261.3 0.273
+  cut 1579.9 25.0 -22.0 260.2 0.272
+  cut 1591.5 57.0 -22.0 248.6 0.261
+  cut 1663.0 255.0 -22.0 199.3 0.254
+  cut 1672.9 270.0 -22.0 191.1 0.259
+  cut 1683.8 280.0 -22.0 181.3 0.269
+  cut 1779.7 386.0 -22.0 97.4 0.423
+  cut 1791.6 393.0 -22.0 86.3 0.472
+  cut 1813.1 397.0 -22.0 65.2 0.620
+  cut 1877.7 409.0 -22.0 1.9 1.000
+  control elevator 40 22 397
+  twin stab_left
+
+surface fin fin 0 0 8 2.12 8
+  cut 1658.0 0.0 -107.0 280.0 0.500
+  cut 1658.0 0.0 126.0 280.0 0.500
+  cut 1481.8 0.0 127.0 456.2 0.307
+  cut 1579.6 0.0 200.7 358.4 0.391
+  cut 1677.3 0.0 274.3 260.7 0.537
+  cut 1775.1 0.0 348.0 162.9 0.859
+  cut 1872.8 0.0 421.6 65.2 1.000
+  control rudder 40 0 528.634
+
+body 0 40 -45 41
+body 30 53 -74 48
+body 60 66 -154 59
+body 90 86 -170 65
+body 130 106 -175 70
+body 190 137 -178 75
+body 250 169 -177 77
+body 310 194 -174 77
+body 370 213 -168 77
+body 430 225 -164 74
+body 490 234 -159 72
+body 550 235 -155 68
+body 610 233 -151 65
+body 670 231 -147 62
+body 730 229 -143 59
+body 790 226 -138 57
+body 850 218 -133 56
+body 910 209 -129 54
+body 970 203 -126 52
+body 1030 198 -124 49
+body 1090 194 -122 47
+body 1150 189 -122 45
+body 1210 184 -121 42
+body 1270 178 -121 40
+body 1330 172 -121 37
+body 1390 169 -121 34
+body 1450 167 -122 31
+body 1510 163 -123 28
+body 1570 159 -124 25
+body 1630 155 -126 21
+body 1690 150 -129 17
+body 1750 146 -131 13
+body 1810 142 -129 9
+body 1870 138 -119 6
+body 1938 133 -107 2
+
+wheel 404 256 -305 main
+wheel 404 -256 -305 main
+wheel 1788 0 -175 tail
+hard 766 940 -36
+hard 766 -940 -36
+hard -97 0 0
+hard 769 0 -140
+hard 969 0 203
+hard 1878 0 422

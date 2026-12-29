@@ -1,0 +1,14 @@
+[configuration]
+
+entry_symbol = "f3a_sim_library_init"
+compatibility_minimum = "4.4"
+reloadable = false
+
+[libraries]
+
+; One optimised build per platform (the 1 kHz flight model wants -O2 even in the editor).
+linux.x86_64 = "res://bin/libf3a_sim.linux.template_release.x86_64.so"
+linux.arm64 = "res://bin/libf3a_sim.linux.template_release.arm64.so"
+windows.x86_64 = "res://bin/libf3a_sim.windows.template_release.x86_64.dll"
+macos = "res://bin/libf3a_sim.macos.template_release.universal.dylib"
+android.arm64 = "res://bin/libf3a_sim.android.template_release.arm64.so"

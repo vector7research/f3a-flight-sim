@@ -1,0 +1,46 @@
+; Engine configuration file.
+; Godot 4.4
+
+config_version=5
+
+[application]
+
+config/name="F3A Sim"
+config/description="F3A pattern flight simulator for Meta Quest 3 (PC VR) and desktop."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+boot_splash/bg_color=Color(0.024, 0.031, 0.047, 1)
+boot_splash/image="res://splash.png"
+boot_splash/fullsize=true
+boot_splash/stretch_mode=1
+boot_splash/use_filter=true
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/vsync/vsync_mode=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=120
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=0
+lights_and_shadows/directional_shadow/size=8192
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/use_debanding=true
+textures/default_filters/anisotropic_filtering_level=4
+environment/defaults/default_clear_color=Color(0.55, 0.7, 0.9, 1)
+
+[xr]
+
+openxr/enabled=true
+openxr/startup_alert=false
+openxr/reference_space=1
+openxr/foveation_level=0
+shaders/enabled=true
